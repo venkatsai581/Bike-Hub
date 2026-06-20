@@ -1,0 +1,43 @@
+.bike-card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+
+  transition: 0.3s;
+}
+
+.bike-card:hover {
+  transform: translateY(-8px);
+}
+
+.bike-card img {
+  height: 250px;
+  object-fit: cover;
+}
+
+.bike-info {
+  padding: 20px;
+}
+
+.bike-info h3 {
+  margin-bottom: 10px;
+}
+
+.bike-info p {
+  color: gray;
+  margin-bottom: 15px;
+}
+
+.bike-info h4 {
+  color: #f97316;
+  margin-bottom: 20px;
+}
+
+.details-btn {
+  background: #0f172a;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+}

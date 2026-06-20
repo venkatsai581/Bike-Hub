@@ -1,0 +1,78 @@
+/*
+==================================================
+GLOBAL RESET
+==================================================
+*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f8fafc;
+  color: #1e293b;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+button {
+  cursor: pointer;
+}
+
+.container {
+  width: 90%;
+  max-width: 1300px;
+  margin: auto;
+}
+
+/*
+==================================================
+PAGE STYLING
+==================================================
+*/
+
+.page {
+  min-height: 70vh;
+  padding: 60px 0;
+}
+
+.page h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #0f172a;
+}
+
+.page p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+/*
+==================================================
+RESPONSIVE
+==================================================
+*/
+
+@media (max-width: 768px) {
+  .page h1 {
+    font-size: 2rem;
+  }
+}

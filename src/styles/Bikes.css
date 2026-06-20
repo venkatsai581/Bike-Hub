@@ -1,0 +1,47 @@
+.bikes-page {
+  padding: 80px 0;
+}
+
+.bikes-page h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 3rem;
+}
+
+.search-box {
+  margin-bottom: 30px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+.filters {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.filters button {
+  padding: 12px 25px;
+  border: none;
+  background: #0f172a;
+  color: white;
+  border-radius: 10px;
+}
+
+.filters button:hover {
+  background: #f97316;
+}
+
+@media (max-width: 576px) {
+  .bikes-page h1 {
+    font-size: 2rem;
+  }
+}
